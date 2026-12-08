@@ -97,10 +97,6 @@ Because the form used dropdown menus for the categorical fields, the responses w
 
 **Figure 3.** Steeping method (how the tea is sold) of teas sold at Carleton University campus locations.
 
-
-
-Raw data and the form design are stored in the repository under [`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw) and [`tools/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/tools). The counts above are summarized in [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
-
 </section>
 
 <section id="findings" class="section-block" markdown="1">
