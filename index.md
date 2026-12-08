@@ -65,7 +65,9 @@ Because the form used dropdown menus for the categorical fields, the responses w
 | Tisane | 27 |
 
 <img width="431" height="367" alt="source" src="https://github.com/user-attachments/assets/b52724cd-f7c5-4625-92bd-2604f526b96d" />
+
 **Figure 1.** Botanical source of teas sold at Carleton University campus locations. "Combination" refers to blends of tea leaves and other botanicals.
+
 
 
 **Table 3.** Frequency of teas by tea category
@@ -77,7 +79,9 @@ Because the form used dropdown menus for the categorical fields, the responses w
 | Green | 27 |
 
 <img width="360" height="377" alt="category" src="https://github.com/user-attachments/assets/c90a9901-c6b9-4892-b0f9-179b2bd3362b" />
+
 **Figure 2.** Tea categories of teas sold at Carleton University campus locations.
+
 
 
 **Table 4.** Frequency of teas by steeping method
@@ -90,7 +94,9 @@ Because the form used dropdown menus for the categorical fields, the responses w
 | Liquid Concentrate | 2 |
 
 <img width="595" height="343" alt="steep" src="https://github.com/user-attachments/assets/c2a533a5-9050-4b73-921e-fd3d61ba7367" />
+
 **Figure 3.** Steeping method (how the tea is sold) of teas sold at Carleton University campus locations.
+
 
 
 Raw data and the form design are stored in the repository under [`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw) and [`tools/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/tools). The counts above are summarized in [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
