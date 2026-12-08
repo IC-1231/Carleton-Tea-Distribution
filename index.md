@@ -4,7 +4,7 @@ title: "Communicating Findings"
 
 # {{ site.title }}
 
-*A one-page research report. See [Paradata](paradata.md) for methodological choices, issues, and implications, and [Practice Exercises](exercises.md) for skill-building logs.*
+*A one-page research report.
 
 <section id="question" class="section-block" markdown="1">
 
