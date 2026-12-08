@@ -109,7 +109,7 @@ Throughout researching the many different teas, a few things stood out to me.
 
 2. **Where the tea comes from.** I was surprised by how much of the tea came from India: 28 teas. There was also a pattern with herbal teas, which often came from Egypt. This makes sense, since herbal teas are made from flowers, leaves, and other botanicals that may thrive around the Nile River.
 
-3. **One plant, many teas.** I was amazed by how many different teas can be made from a single plant. Black and green tea both come from *Camellia sinensis*, and the difference comes down to how the leaves are processed (see figure 1).
+3. **Camellia Sinensis.** I was amazed by how many different teas can be made from a single plant. Black and green tea both come from *Camellia sinensis*, and the difference comes down to how the leaves are processed (see figure 1).
 
 
 This Personal Digital Archaeology Project helped answer my original curiosities about tea, and taught me far more than I expected. Tea on campus is mostly black tea sold in tea bags, much of it comes from India, while herbal teas tend to come from Egypt. I also learned that "tea" covers a substantially large range of beverages, and that unless a drink comes from *Camellia sinensis*, it is not considered a true tea.
