@@ -111,24 +111,6 @@ Throughout researching the many different teas, a few things stood out to me.
 
 3. **One plant, many teas.** I was amazed by how many different teas can be made from a single plant. Black and green tea both come from *Camellia sinensis*, and the difference comes down to how the leaves are processed (see figure 1).
 
-<table>
-  <thead>
-    <tr>
-      <th>Category</th>
-      <th>Count</th>
-      <th>Key Observation</th>
-    </tr>
-  </thead>
-  <tbody>
-    {% for row in site.data.findings_summary %}
-    <tr>
-      <td>{{ row.category }}</td>
-      <td>{{ row.count }}</td>
-      <td>{{ row.observation }}</td>
-    </tr>
-    {% endfor %}
-  </tbody>
-</table>
 
 This Personal Digital Archaeology Project helped answer my original curiosities about tea, and taught me far more than I expected. Tea on campus is mostly black tea sold in tea bags, much of it comes from India, while herbal teas tend to come from Egypt. I also learned that "tea" covers a substantially large range of beverages, and that unless a drink comes from *Camellia sinensis*, it is not considered a true tea.
 
